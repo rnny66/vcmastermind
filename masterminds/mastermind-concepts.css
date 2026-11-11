@@ -49,7 +49,7 @@
 .program-section-label {
     display: block;
     margin-bottom: 1.5rem;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-family: var(--font-body);
     font-size: 0.75rem;
     font-weight: 500;
@@ -70,7 +70,7 @@
 .program-hero h1 em,
 .program-title em,
 .program-closing h2 em {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-style: italic;
 }
 

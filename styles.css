@@ -6,7 +6,10 @@
     --color-primary-soft: rgba(28, 78, 70, 0.08);
     --color-accent: #ff8a00;
     --color-accent-light: #ffaa40;
-    --color-taupe: #6B7A77;
+    /* Text-only accent for light backgrounds (4.6:1 on stone, the worst case).
+       Never use on --color-primary: use --color-accent-light there. */
+    --color-accent-text: #995300;
+    --color-taupe: #5a6664;
     --color-stone: #E8E4DC;
     --color-sage: #E9EFED;
     --font-display: 'Cormorant Garamond', Georgia, serif;
@@ -267,25 +270,8 @@ nav .container {
     font-weight: 500;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     margin-bottom: 1.5rem;
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--color-accent);
-}
-
-.status-dot {
-    width: 10px;
-    height: 10px;
-    flex-shrink: 0;
-    border-radius: 50%;
-    background: #2ecc40;
-    box-shadow: 0 0 0 3px rgba(46, 204, 64, 0.25);
-    animation: pulse-dot 2s ease-in-out infinite;
-}
-
-@keyframes pulse-dot {
-    0%, 100% { box-shadow: 0 0 0 3px rgba(46, 204, 64, 0.25); }
-    50% { box-shadow: 0 0 0 8px rgba(46, 204, 64, 0.1); }
 }
 
 .hero h1 {
@@ -299,7 +285,7 @@ nav .container {
 
 .hero h1 em {
     font-style: italic;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .hero-description {
@@ -351,6 +337,14 @@ nav .container {
 .hero-cta span {
     position: relative;
     z-index: 1;
+}
+
+/* Keep hero button labels on one line where the hero is two columns;
+   below that the buttons go full width and long labels may wrap. */
+@media (min-width: 1025px) {
+    .hero-cta span {
+        white-space: nowrap;
+    }
 }
 
 .hero-cta:hover {
@@ -421,11 +415,12 @@ nav .container {
     right: 2rem;
     background: rgba(247, 245, 240, 0.95);
     padding: 1.5rem;
-    border-left: 3px solid var(--color-accent);
+    border: 1px solid rgba(28, 78, 70, 0.25);
     backdrop-filter: blur(10px);
 }
 
 .hero-details {
+    text-align: left;
     background: var(--color-stone);
     padding: 2.5rem;
     position: relative;
@@ -513,7 +508,7 @@ nav .container {
     font-weight: 500;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     margin-bottom: 1.5rem;
 }
 
@@ -676,8 +671,7 @@ nav .container {
     font-family: var(--font-display);
     font-size: 2.5rem;
     font-weight: 400;
-    color: var(--color-accent);
-    opacity: 0.6;
+    color: var(--color-accent-text);
     margin-bottom: 1rem;
 }
 
@@ -894,7 +888,7 @@ nav .container {
 .timeline-date {
     font-size: 0.85rem;
     font-weight: 500;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     min-width: 120px;
 }
 
@@ -1114,14 +1108,14 @@ nav .container {
 
 .price-period {
     font-size: 0.95rem;
-    color: rgba(247, 245, 240, 0.5);
+    color: rgba(247, 245, 240, 0.7);
     margin-bottom: 0.5rem;
 }
 
 .price-comparison {
     font-size: 0.9rem;
     font-style: italic;
-    color: rgba(247, 245, 240, 0.6);
+    color: rgba(247, 245, 240, 0.7);
     margin-bottom: 2.5rem;
 }
 
@@ -1148,7 +1142,7 @@ nav .container {
 
 .price-note {
     font-size: 0.85rem;
-    color: rgba(247, 245, 240, 0.5);
+    color: rgba(247, 245, 240, 0.7);
     margin-top: 1.5rem;
 }
 
@@ -1188,7 +1182,7 @@ nav .container {
 
 .cta-title em {
     font-style: italic;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .cta-description {
@@ -1433,11 +1427,11 @@ footer a:focus-visible {
 
     .facilitator-card {
         grid-template-columns: 1fr;
-        text-align: center;
+        text-align: left;
     }
 
     .facilitator-image {
-        margin: 0 auto;
+        margin: 0;
     }
 
     .facilitator-card:has(.about-image) {
@@ -1542,24 +1536,9 @@ footer a:focus-visible {
 }
 
 .service-card {
-    padding: 3rem;
-    background: var(--color-cream);
-    border: 1px solid transparent;
-    transition: all 0.4s ease;
+    padding: 2.5rem 0 0;
+    border-top: 1px solid var(--color-primary);
     text-align: left;
-}
-
-.service-card:hover {
-    background: var(--color-cream);
-    border-color: var(--color-primary);
-    transform: translateY(-5px);
-}
-
-.service-icon {
-    width: 56px;
-    height: 56px;
-    color: var(--color-primary);
-    margin-bottom: 1.5rem;
 }
 
 .service-card h3 {
@@ -1593,7 +1572,7 @@ footer a:focus-visible {
 }
 
 .service-link:hover {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .service-link svg {
@@ -1623,8 +1602,7 @@ footer a:focus-visible {
     font-family: var(--font-display);
     font-size: 3rem;
     font-weight: 400;
-    color: var(--color-accent);
-    opacity: 0.6;
+    color: var(--color-accent-text);
     margin-bottom: 1rem;
 }
 
@@ -1774,6 +1752,13 @@ footer a:focus-visible {
     grid-template-columns: repeat(3, 1fr);
 }
 
+/* Three-up cards are too narrow for a side-by-side portrait and bio:
+   stack them so the bio gets the full column. */
+.facilitators-grid--three .facilitator-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
 @media (max-width: 1024px) {
     .facilitators-grid--three {
         grid-template-columns: repeat(2, 1fr);
@@ -1800,6 +1785,7 @@ footer a:focus-visible {
 /* CVC Mastermind: Facilitator LinkedIn link */
 .facilitator-linkedin {
     display: inline-block;
+    padding: 0.5rem 0;
     margin-top: 0.75rem;
     font-size: 0.85rem;
     font-weight: 500;
@@ -1940,7 +1926,7 @@ footer a:focus-visible {
         .testimonial-kicker {
             display: block;
             margin-bottom: 1.1rem;
-            color: var(--color-accent);
+            color: var(--color-accent-text);
             font-size: 0.75rem;
             font-weight: 500;
             letter-spacing: 0.2em;
@@ -1958,7 +1944,7 @@ footer a:focus-visible {
         }
 
         .testimonial-hero h1 em {
-            color: var(--color-accent);
+            color: var(--color-accent-text);
             font-weight: 400;
         }
 
@@ -2143,7 +2129,7 @@ footer a:focus-visible {
             display: inline-block;
             padding: 0.35rem 0.65rem;
             border: 1px solid currentColor;
-            font-size: 0.68rem;
+            font-size: 0.75rem;
             font-weight: 500;
             letter-spacing: 0.12em;
             text-transform: uppercase;
@@ -2203,7 +2189,7 @@ footer a:focus-visible {
 
         .proof-card--stone .proof-quote em,
         .proof-card--sage .proof-quote em {
-            color: var(--color-accent);
+            color: var(--color-accent-text);
         }
 
         .testimonial-person {
@@ -2437,7 +2423,7 @@ footer a:focus-visible {
             flex: 0 0 auto;
             padding: 0.4rem 0.55rem;
             background: rgba(45, 58, 56, 0.75);
-            font-size: 0.7rem;
+            font-size: 0.75rem;
             letter-spacing: 0.08em;
         }
 
@@ -2615,8 +2601,8 @@ footer a:focus-visible {
 
         .testimonial-dialog-eyebrow {
             margin: 0 0 0.75rem;
-            color: var(--color-accent);
-            font-size: 0.72rem;
+            color: var(--color-accent-text);
+            font-size: 0.75rem;
             font-weight: 500;
             letter-spacing: 0.15em;
             text-transform: uppercase;
@@ -2676,7 +2662,7 @@ footer a:focus-visible {
         }
 
         .testimonial-dialog-link:hover {
-            color: var(--color-accent);
+            color: var(--color-accent-text);
         }
 
         .testimonial-video-description {
@@ -2798,7 +2784,7 @@ footer a:focus-visible {
             .testimonial-filter {
                 min-width: 0;
                 padding-inline: 0.4rem;
-                font-size: 0.68rem;
+                font-size: 0.75rem;
                 white-space: nowrap;
             }
 
@@ -2925,7 +2911,7 @@ footer a:focus-visible {
 }
 
 .filter-label {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -2997,7 +2983,7 @@ footer a:focus-visible {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -3007,8 +2993,8 @@ footer a:focus-visible {
 }
 
 .program-badge--open {
-    color: var(--color-accent);
-    border-color: var(--color-accent);
+    color: var(--color-accent-text);
+    border-color: var(--color-accent-text);
 }
 
 .program-badge--closed {

@@ -32,7 +32,7 @@
 .who-for-title em,
 .slim-bio-title em {
     font-style: italic;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 /* ---------- Offset-border frame (hero stat, calculator, bio, testimonials) ---------- */
@@ -88,7 +88,7 @@
     font-size: 0.9rem;
     font-weight: 500;
     line-height: 1.6;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 /* ---------- Hero stats (2x2) ---------- */
@@ -179,7 +179,7 @@
 .slim-criteria-num {
     font-family: var(--font-display);
     font-size: 1.4rem;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     margin-bottom: 1.1rem;
 }
 
@@ -207,7 +207,7 @@
 .slim-tier-letter {
     font-family: var(--font-display);
     font-size: 2.2rem;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     line-height: 1;
     margin-bottom: 1.5rem;
 }
@@ -252,6 +252,10 @@
 .slim-tier--featured {
     background: var(--color-primary);
     color: var(--color-cream);
+}
+
+.slim-tier--featured .slim-tier-letter {
+    color: var(--color-accent-light);
 }
 
 .slim-tier--featured h3,
@@ -442,7 +446,7 @@
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -515,7 +519,7 @@
 
 .slim-step-tag {
     display: inline-block;
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -614,7 +618,7 @@
 
 .slim-quote-pull em {
     font-style: italic;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .slim-quote-body {
