@@ -107,13 +107,16 @@ vid/                                Self-hosted testimonial videos
 
 ## Local agent skills
 
-The repository currently includes 26 project-local skills under `.agents/skills/`.
+The repository currently includes 22 project-local skills under `.agents/skills/`.
 They cover frontend design and redesign, visual direction, prototyping, brand work,
 motion creation and review, mobile/native behavior, and specialist workflows such as
 Sonner and Swift.
 
 - Treat each skill's `SKILL.md` as its source of truth. Read it completely before using
   that skill, along with any required files it directly references.
+- `design-taste-frontend` (about 39 MB) is gitignored, so a fresh clone lacks it. Reinstall
+  with `npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend`.
+- Impeccable is used through the installed `impeccable` plugin, not a local copy.
 - Use the smallest relevant set of skills for the task and follow any explicit-only
   activation rule in the skill metadata.
 - For this vanilla website, prefer the web/frontend, redesign, accessibility, and CSS

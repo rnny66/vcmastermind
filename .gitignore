@@ -14,3 +14,6 @@ resources/
 # Draft program pages, not live yet
 masterminds/investor-relations.html
 masterminds/private-equity-partner-track.html
+
+# Large upstream skill (39 MB); reinstall with: npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend
+.agents/skills/design-taste-frontend/
