@@ -18,10 +18,11 @@ scope is broader than the original Emerging Manager Mastermind landing page.
 
 ## Current published status
 
-Snapshot from `masterminds/masterminds-overview.html` on 2026-09-25:
+Snapshot from `masterminds/masterminds-overview.html` on 2026-12-18:
 
-- Emerging Manager Mastermind: enrolling cohort 2
-- Investment Manager Mastermind: applications open
+- Emerging Manager Mastermind: cohort 3 starts 10 February 2027; apply by 20 January 2027
+- Investment Manager Mastermind: cohort 2 starts 17 February 2027; apply by 27 January 2027
+- Mothers in Capital: starts 18 February 2027; apply by 27 January 2027
 - Corporate Venture Capital Mastermind: pilot pre-application
 - NextGen Women's Capital Circle / wealth stewards: coming soon
 
@@ -32,7 +33,8 @@ still point to the eligibility-check form.
 
 `new-pages/` contains concept copy for three possible future offerings—Investor
 Relations Mastermind, Mothers in Capital, and a Private Equity Partner Track. These are
-draft source documents only; no corresponding HTML routes have been implemented.
+draft source documents. Mothers in Capital is now live at
+`masterminds/mothers-in-capital.html`; the other two have no public routes.
 
 ## Repository map
 
@@ -49,6 +51,8 @@ masterminds/masterminds-overview.html            Filterable program directory
 masterminds/emerging-manager.html                Emerging Manager program
 masterminds/investment-manager.html              Investment Manager program
 masterminds/corporate-venture.html               Corporate VC pilot
+masterminds/mothers-in-capital.html              Mothers in Capital program
+404.html                                        Not-found page (root-absolute URLs)
 masterminds/nextgen-womens-capital-circle.html   NextGen / wealth stewardship program
 slim/slim-en.html                                SLIM landing page, English
 slim/slim-nl.html                                SLIM landing page, Dutch
@@ -276,8 +280,7 @@ include:
 
 - add GA4 only after receiving a measurement ID, with matching privacy disclosures
 - self-host Google Fonts and remove the corresponding third-party disclosure
-- add missing meta descriptions and improve one generic homepage link label
-- resolve the deferred site-wide color-contrast token changes
+- improve one generic homepage link label
 - re-check the reported Brevo stylesheet console issue in production
 
 Do not silently fold these broader tasks into unrelated changes.

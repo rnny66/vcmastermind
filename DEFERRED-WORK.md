@@ -6,7 +6,12 @@ what was found along the way that the audit didn't call out. See the branch
 
 ## Deferred by explicit decision
 
-### High #2 — Color contrast
+### High #2 — Color contrast (DONE 2026-11-10)
+
+Executed: `--color-taupe` is now `#5a6664`, `--color-accent-text` (`#995300`) carries
+text-only accent on light backgrounds, and dark-background opacities were raised.
+The NextGen stylesheet got the equivalent tokens. The original spec is kept below
+for reference.
 
 Still not touched — this is a sitewide brand-token change (39 selectors across
 `styles.css`) and was judged too large to make unreviewed in a UI/UX-fix pass.
