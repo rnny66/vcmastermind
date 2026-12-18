@@ -18,11 +18,11 @@ scope is broader than the original Emerging Manager Mastermind landing page.
 
 ## Current published status
 
-Snapshot from `masterminds/masterminds-overview.html` on 2026-11-10:
+Snapshot from `masterminds/masterminds-overview.html` on 2026-12-18:
 
-- Emerging Manager Mastermind: cohort 3 applications open
-- Investment Manager Mastermind: cohort 1 running, applications open for cohort 2
-- Mothers in Capital: applications open, starts 12 January 2027
+- Emerging Manager Mastermind: cohort 3 starts 10 February 2027; apply by 20 January 2027
+- Investment Manager Mastermind: cohort 2 starts 17 February 2027; apply by 27 January 2027
+- Mothers in Capital: starts 18 February 2027; apply by 27 January 2027
 - Corporate Venture Capital Mastermind: pilot pre-application
 - NextGen Women's Capital Circle / wealth stewards: coming soon
 
